@@ -4,9 +4,7 @@ Conceitos básicos para firmar conhecimentos dos produtos para apoio de logísti
 
 ## Entrada de produtos CD
 
-Pedido de compra -> Recebimento dos produtos
-
-* Realizado pedido de compra
-* Entrega dos produtos pelo fornecedor, onde:
-  * Conferência se há pedido de compra atrelado a entrega
-  * 
+* Cria placa caminhão no - GCAN
+* Vincular todas NFE recebidas na placa - GCAN
+* Autorização de desembarque (`CTR_NOTA_FISCAL_RECEB` -- ID_GUIA = numero de ID da placa)
+* INT_E_CAB_NOTA_FISCAL - Integração WMS

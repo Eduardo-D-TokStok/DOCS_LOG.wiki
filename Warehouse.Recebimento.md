@@ -26,7 +26,7 @@ Uma vez criada a placa, são vinculadas as NFT (Notas Fiscais de Terceiros) a es
 ![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
 
 ## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
-Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas. A query normalmente 
+Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas.
 ![image](https://user-images.githubusercontent.com/104908994/234877472-752b3e86-229d-4f30-bdaf-66eb22a2beee.png)
 
 Exemplo de query pela NF e data de entrada:

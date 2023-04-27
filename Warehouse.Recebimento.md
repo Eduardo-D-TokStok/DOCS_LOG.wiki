@@ -2,11 +2,18 @@
 
 Fluxo de operações logística, relacionadas a etapa de recebimento no CD (Centro de Distribuição) e seus vínculos com os sistemas que são da competência da squad de tecnologia logística.
 
+❗ Nomenclatura de interfaces GC:
+* INT_E - GC para WMS
+* INT_S - WMS para GC
+* DET - Detalhe
+* CAB - Cabeçalho
+
 As etapas são:
 
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
 2. (GCAN) Vínculo das NFTs com a placa cadastrada 
 3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
+4. (GC) Input `INT_E_CAB_NOTA_FISCAL` e 'INT_E_DET_NOTA_FISCAL'
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -33,15 +40,12 @@ SELECT
       AND DT_ADDROW >= '01/03/2023'
 ```
 
+## (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
+Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB/pedido) e de detalhes (DET/itens)
+`INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`. Essas informações são disponibilizadas nessas interfaces através do NiFi.
+❗ (ID_PROCESSADO como funciona? Quais opções tem? CD_PRODUTO é o SKU?).
+![image](https://user-images.githubusercontent.com/104908994/234949313-de9a05d8-8186-4f59-9bec-c0409c583de6.png)
+![image](https://user-images.githubusercontent.com/104908994/234949606-73f2b2ac-cde8-4ccd-91a4-4698c84ac6a9.png)
 
 
-* Cria placa caminhão no - GCAN
-* Vincular todas NFE recebidas na placa - GCAN
-* Autorização de desembarque (`CTR_NOTA_FISCAL_RECEB` -- ID_GUIA = numero de ID da placa)
-* INT_E_CAB_NOTA_FISCAL - Integração WMS
-
-❗ Nomenclatura de interfaces GC:
-* INT_E - GC para WMS
-* INT_S - WMS para GC
-* DET - Detalhe
-* CAB - Cabeçalho
+❗ ❗ ❗ Acertar imagens de banco, diminuir altura

@@ -4,12 +4,23 @@ Fluxo de operações logística, relacionadas a etapa de recebimento no CD (Cent
 
 As etapas são:
 
-1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor
+1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
+2. (GCAN) Vínculo das NFTs com a placa cadastrada 
+3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
 
 
-## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor
-Com a chegada dos produtos no CD, o time de recebimento cria na tela XXXXXX a placa do caminhão (imagem abaixo). Uma vez criada a placa é vinculada as NFS (Notas Fiscais de Saída) a essa placa pela mesma tela do GCAN.
+## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
+Com a chegada dos produtos no CD, o time de recebimento cria na tela `LG360F` a placa do caminhão (imagem abaixo). 
+![image](https://user-images.githubusercontent.com/104908994/234868175-b3b6cc1e-cba9-46f1-9f66-9f4252da3bfd.png)
+![image](https://user-images.githubusercontent.com/104908994/234868246-842edaac-d605-4ec3-945d-5ca0ae1bb70b.png)
 
+## (GCAN) Vínculo das NFTs com a placa cadastrada 
+Uma vez criada a placa, são vinculadas as NFT (Notas Fiscais de Terceiros) a essa placa pela tela `RC101F` (imagem abaixo).
+![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
+
+## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
+Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas. A query normalmente 
+![image](https://user-images.githubusercontent.com/104908994/234877472-752b3e86-229d-4f30-bdaf-66eb22a2beee.png)
 
 
 * Cria placa caminhão no - GCAN

@@ -43,7 +43,7 @@ SELECT
 ```
 
 ## (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
-Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB/pedido) e de detalhes (DET/itens)
+Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB) e de detalhes (DET/itens)
 `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`. Essas informações são disponibilizadas nessas interfaces através do NiFi.
 ❗ (ID_PROCESSADO como funciona? Quais opções tem? CD_PRODUTO é o SKU?).
 ![image](https://user-images.githubusercontent.com/104908994/234973487-ba9e5840-754f-415a-ae8a-7562112d8bf8.png)

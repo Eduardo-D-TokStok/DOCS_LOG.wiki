@@ -14,6 +14,7 @@ As etapas são:
 2. (GCAN) Vínculo das NFTs com a placa cadastrada 
 3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
 4. (GC) Input `INT_E_CAB_NOTA_FISCAL` e 'INT_E_DET_NOTA_FISCAL'
+5. (WMS)
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -26,8 +27,9 @@ Uma vez criada a placa, são vinculadas as NFT (Notas Fiscais de Terceiros) a es
 ![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
 
 ## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
-Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas.
-![image](https://user-images.githubusercontent.com/104908994/234877472-752b3e86-229d-4f30-bdaf-66eb22a2beee.png)
+Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas. 
+❗ (ID_PROCESSADO como funciona? Quais opções tem? ID_LOCAL_DES? Campos principais?)
+![image](https://user-images.githubusercontent.com/104908994/234973089-4e5fb62c-d9fd-4b9d-bb88-de1d021d3947.png)
 
 Exemplo de query pela NF e data de entrada:
 ```
@@ -44,8 +46,6 @@ SELECT
 Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB/pedido) e de detalhes (DET/itens)
 `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`. Essas informações são disponibilizadas nessas interfaces através do NiFi.
 ❗ (ID_PROCESSADO como funciona? Quais opções tem? CD_PRODUTO é o SKU?).
-![image](https://user-images.githubusercontent.com/104908994/234949313-de9a05d8-8186-4f59-9bec-c0409c583de6.png)
-![image](https://user-images.githubusercontent.com/104908994/234949606-73f2b2ac-cde8-4ccd-91a4-4698c84ac6a9.png)
+![image](https://user-images.githubusercontent.com/104908994/234973487-ba9e5840-754f-415a-ae8a-7562112d8bf8.png)
+![image](https://user-images.githubusercontent.com/104908994/234973563-1be9b534-992e-4873-ab65-b4f78d1ceafc.png)
 
-
-❗ ❗ ❗ Acertar imagens de banco, diminuir altura

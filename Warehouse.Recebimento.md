@@ -22,6 +22,18 @@ Uma vez criada a placa, são vinculadas as NFT (Notas Fiscais de Terceiros) a es
 Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas. A query normalmente 
 ![image](https://user-images.githubusercontent.com/104908994/234877472-752b3e86-229d-4f30-bdaf-66eb22a2beee.png)
 
+Exemplo de query pela NF e data de entrada:
+```
+SELECT
+      ctr.ID_RECEBIDO,
+      ctr.ID_PROCESSADO,
+      ctr.*, ROWID
+      FROM CTR_NOTA_FISCAL_RECEB ctr
+      WHERE NU_NOTA IN &NOTA
+      AND DT_ADDROW >= '01/03/2023'
+```
+
+
 
 * Cria placa caminhão no - GCAN
 * Vincular todas NFE recebidas na placa - GCAN

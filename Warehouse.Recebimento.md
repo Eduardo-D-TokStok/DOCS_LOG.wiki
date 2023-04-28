@@ -11,9 +11,9 @@ Fluxo de operações logística, relacionadas a etapa de recebimento no CD (Cent
 As etapas são:
 
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
-2. (GCAN) Vínculo das NFTs com a placa cadastrada 
+2. (GCAN) Entrada das NFs
 3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
-4. (GC) Input `INT_E_CAB_NOTA_FISCAL` e 'INT_E_DET_NOTA_FISCAL'
+4. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 5. (WMS)
 
 
@@ -22,8 +22,8 @@ Com a chegada dos produtos no CD, o time de recebimento cria na tela `LG360F` a 
 ![image](https://user-images.githubusercontent.com/104908994/234868175-b3b6cc1e-cba9-46f1-9f66-9f4252da3bfd.png)
 ![image](https://user-images.githubusercontent.com/104908994/234868246-842edaac-d605-4ec3-945d-5ca0ae1bb70b.png)
 
-## (GCAN) Vínculo das NFTs com a placa cadastrada 
-Uma vez criada a placa, são vinculadas as NFT (Notas Fiscais de Terceiros) a essa placa pela tela `RC101F` (imagem abaixo).
+## (GCAN) Entrada das NFs
+Uma vez criada a placa, são dadas entradas nas NFs pela tela `RC101F` (imagem abaixo).
 ![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
 
 ## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`

@@ -13,17 +13,18 @@ As etapas são:
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
 2. (GCAN) Entrada das NFs
 3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
-4. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
-5. (WMS)
+4. (GCAN) AUTORIZAÇÃO DE DESEMBARQUE
+5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
+6. (WMS)
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
-Com a chegada dos produtos no CD, o time de recebimento cria na tela `LG360F` a placa do caminhão (imagem abaixo). 
+Com a chegada dos produtos no CD, o time de recebimento cria na tela `LG360F`/Guia de liberação a placa do caminhão (imagem abaixo). 
 ![image](https://user-images.githubusercontent.com/104908994/234868175-b3b6cc1e-cba9-46f1-9f66-9f4252da3bfd.png)
 ![image](https://user-images.githubusercontent.com/104908994/234868246-842edaac-d605-4ec3-945d-5ca0ae1bb70b.png)
 
 ## (GCAN) Entrada das NFs
-Uma vez criada a placa, são dadas entradas nas NFs pela tela `RC101F` (imagem abaixo).
+Uma vez criada a placa, são dadas entradas nas NFs pela tela `RC101F` (imagem abaixo). Nesse processo é vinculada as NFs inputadas com a placa feita (guia de liberação) na tela anterior
 ![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
 
 ## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
@@ -41,6 +42,12 @@ SELECT
       WHERE NU_NOTA IN &NOTA
       AND DT_ADDROW >= '01/03/2023'
 ```
+
+## (GCAN) AUTORIZAÇÃO DE DESEMBARQUE
+Tela `RC106F` realiza a autorização do desembarque. Nela é informada a placa, a tela traz as NFs vinculadas a ela e seleciona quais serão liberadas para autorizar o desembarque.
+
+![image](https://user-images.githubusercontent.com/104908994/235224128-7256f48e-7897-448d-8c0d-a3f196aa0849.png)
+
 
 ## (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB) e de detalhes (DET/itens)

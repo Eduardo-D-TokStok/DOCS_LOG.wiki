@@ -1,1 +1,2 @@
 -Na tok não gera etiqueta de avaria;
+-RTA tem que estar em uma master separada;

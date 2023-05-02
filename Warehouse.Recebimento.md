@@ -13,7 +13,7 @@ As etapas são:
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
 2. (GCAN) Entrada das NFs
 3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
-4. (GCAN) AUTORIZAÇÃO DE DESEMBARQUE
+4. (GCAN) Autorização de desembarque
 5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 6. (WMS)
 
@@ -43,7 +43,7 @@ SELECT
       AND DT_ADDROW >= '01/03/2023'
 ```
 
-## (GCAN) AUTORIZAÇÃO DE DESEMBARQUE
+## (GCAN) Autorização de desembarque
 Tela `RC106F` realiza a autorização do desembarque. Nela é informada a placa, a tela traz as NFs vinculadas a ela e seleciona quais serão liberadas para autorizar o desembarque.
 
 ![image](https://user-images.githubusercontent.com/104908994/235224128-7256f48e-7897-448d-8c0d-a3f196aa0849.png)

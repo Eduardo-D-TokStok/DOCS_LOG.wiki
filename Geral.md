@@ -1,0 +1,1 @@
+-Na tok não gera etiqueta de avaria;

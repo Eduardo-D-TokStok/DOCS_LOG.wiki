@@ -12,10 +12,10 @@ As etapas são:
 
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
 2. (GCAN) Entrada das NFs
-3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB` (essa é número 4, dps da autorização de desembarque)
-4. (GCAN) Autorização de desembarque
+3. (GCAN) Autorização de desembarque
+4. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB` (essa é número 4, dps da autorização de desembarque)
 5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
-6. (WMS)
+6. (WMS) Integração com criação das agendas e agrupamento
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -26,6 +26,12 @@ Com a chegada dos produtos no CD, o time de recebimento cria na tela `LG360F`/Gu
 ## (GCAN) Entrada das NFs
 Uma vez criada a placa, são dadas entradas nas NFs pela tela `RC101F` (imagem abaixo). Nesse processo é vinculada as NFs inputadas com a placa feita (guia de liberação) na tela anterior
 ![image](https://user-images.githubusercontent.com/104908994/234870850-376e74b2-ad8e-4e98-a4f1-5e7cc4532ab6.png)
+
+## (GCAN) Autorização de desembarque
+Tela `RC106F` realiza a autorização do desembarque. Nela é informada a placa, a tela traz as NFs vinculadas a ela e seleciona quais serão liberadas para autorizar o desembarque.
+
+![image](https://user-images.githubusercontent.com/104908994/235224128-7256f48e-7897-448d-8c0d-a3f196aa0849.png)
+
 
 ## (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
 Após o preenchimento e liberação da tela de vínculo, é inputado o registro na interface `CTR_NOTA_FISCAL_RECEB` (imagem abaixo). Lá é possível averiguar a placa e suas NFTs vinculadas. 
@@ -43,12 +49,6 @@ SELECT
       AND DT_ADDROW >= '01/03/2023'
 ```
 
-## (GCAN) Autorização de desembarque
-Tela `RC106F` realiza a autorização do desembarque. Nela é informada a placa, a tela traz as NFs vinculadas a ela e seleciona quais serão liberadas para autorizar o desembarque.
-
-![image](https://user-images.githubusercontent.com/104908994/235224128-7256f48e-7897-448d-8c0d-a3f196aa0849.png)
-
-
 ## (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 Na sequência, as informações devem ser disponibilizadas para serem integradas no WMS, as de cabeçalho (CAB) e de detalhes (DET/itens)
 `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`. Essas informações são disponibilizadas nessas interfaces através do NiFi.
@@ -58,4 +58,4 @@ Na sequência, as informações devem ser disponibilizadas para serem integradas
 
 Obs: `NU_SEQ` comum entra as 2 tabelas
 
-## (WMS) integração 
+## (WMS) Integração com criação das agendas e agrupamento

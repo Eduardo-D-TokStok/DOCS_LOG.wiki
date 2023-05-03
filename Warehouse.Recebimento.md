@@ -59,3 +59,8 @@ Na sequência, as informações devem ser disponibilizadas para serem integradas
 Obs: `NU_SEQ` comum entra as 2 tabelas
 
 ## (WMS) Integração com criação das agendas e agrupamento
+Ao ser integrado no WMS, é gerada uma agenda para cada nota. Na tela `Consulta NF por produto` é possível visualizar a agenda vinculada com a NF e a placa do caminhão.
+![image](https://user-images.githubusercontent.com/104908994/236006989-78acfd75-0209-4a4b-9512-bdbd2ec151c7.png)
+
+
+Para facilitar a conferência é feito um agrupamento das notas do mesmo fornecedor, para ser criada 1 agenda com todos itens das notas, para ser feito a conferência 

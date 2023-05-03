@@ -12,7 +12,7 @@ As etapas são:
 
 1. (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
 2. (GCAN) Entrada das NFs
-3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB`
+3. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB` (essa é número 4, dps da autorização de desembarque)
 4. (GCAN) Autorização de desembarque
 5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 6. (WMS)
@@ -56,3 +56,6 @@ Na sequência, as informações devem ser disponibilizadas para serem integradas
 ![image](https://user-images.githubusercontent.com/104908994/234973487-ba9e5840-754f-415a-ae8a-7562112d8bf8.png)
 ![image](https://user-images.githubusercontent.com/104908994/234973563-1be9b534-992e-4873-ab65-b4f78d1ceafc.png)
 
+Obs: `NU_SEQ` comum entra as 2 tabelas
+
+## (WMS) integração 

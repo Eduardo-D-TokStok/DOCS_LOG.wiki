@@ -63,4 +63,5 @@ Ao ser integrado no WMS, é gerada uma agenda para cada nota. Na tela `Consulta 
 ![image](https://user-images.githubusercontent.com/104908994/236006989-78acfd75-0209-4a4b-9512-bdbd2ec151c7.png)
 
 
-Para facilitar a conferência é feito um agrupamento das notas do mesmo fornecedor, para ser criada 1 agenda com todos itens das notas, para ser feito a conferência 
+Para facilitar a conferência, é feito um agrupamento das notas do mesmo fornecedor onde é criada uma agenda agrupada com todos itens das notas. Tal agrupamento é realizado na tela 'Agrupamento de agendas por fornecedor'.
+![image](https://user-images.githubusercontent.com/104908994/236008803-4c618027-0211-4080-8f47-a801a16ab510.png)

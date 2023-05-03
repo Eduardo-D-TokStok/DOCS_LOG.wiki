@@ -2,7 +2,7 @@
 
 Fluxo de operações logística, relacionadas a etapa de recebimento no CD (Centro de Distribuição) e seus vínculos com os sistemas que são da competência da squad de tecnologia logística.
 
-❗ Nomenclatura de interfaces GC:
+❗ Nomenclaturas de interfaces GC:
 * INT_E - GC para WMS
 * INT_S - WMS para GC
 * DET - Detalhe

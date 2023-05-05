@@ -16,6 +16,7 @@ As etapas são:
 4. (GC) Input na interface `CTR_NOTA_FISCAL_RECEB` (essa é número 4, dps da autorização de desembarque)
 5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 6. (WMS) Integração com criação das agendas e agrupamento
+7. (WMS) Geração de etiquetas (Carros aguardando desembarque)
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -58,10 +59,16 @@ Na sequência, as informações devem ser disponibilizadas para serem integradas
 
 Obs: `NU_SEQ` comum entra as 2 tabelas
 
-## (WMS) Integração com criação das agendas e agrupamento
+## (WMS) Integração com criação das agendas e agrupamento (Agrupamento de agendas por fornecedor)
 Ao ser integrado no WMS, é gerada uma agenda para cada nota. Na tela `Consulta NF por produto` é possível visualizar a agenda vinculada com a NF e a placa do caminhão.
 ![image](https://user-images.githubusercontent.com/104908994/236006989-78acfd75-0209-4a4b-9512-bdbd2ec151c7.png)
 
 
-Para facilitar a conferência, é feito um agrupamento das notas do mesmo fornecedor onde é criada uma agenda agrupada com todos itens das notas. Tal agrupamento é realizado na tela 'Agrupamento de agendas por fornecedor'.
+Para facilitar a conferência, é feito um agrupamento das notas do mesmo fornecedor onde é criada uma agenda "mãe" com todas as notas. Tal agrupamento é realizado na tela 'Agrupamento de agendas por fornecedor'.
 ![image](https://user-images.githubusercontent.com/104908994/236008803-4c618027-0211-4080-8f47-a801a16ab510.png)
+
+## (WMS) Geração de etiquetas (Carros aguardando desembarque)
+Ao termino do agrupamento de agendas, é feito o processo de geração das etiquetas para ser feita a conferência. Na tela "Carros aguardando desembarque" localiza a agenda "mãe", ao selecionar a opção etiqueta, é mostrado todos os produtos dela e a quantidade para cada palete. Checando na tela se todos itens possuem endereços apresentados, é confirmado a geração de etiquetas.
+![image](https://user-images.githubusercontent.com/104908994/236525678-17feb470-772e-458a-9148-8128a36d396f.png)
+![image](https://user-images.githubusercontent.com/104908994/236525726-5aa7efd1-36bc-4ce8-a2d1-7e29c4dc94c6.png)
+

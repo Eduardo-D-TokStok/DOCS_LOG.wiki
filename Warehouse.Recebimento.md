@@ -17,6 +17,7 @@ As etapas são:
 5. (GC) Input `INT_E_CAB_NOTA_FISCAL` e `INT_E_DET_NOTA_FISCAL`
 6. (WMS) Integração com criação das agendas e agrupamento
 7. (WMS) Geração de etiquetas (Carros aguardando desembarque)
+8. (WMS) Conferência pelo coletor
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -68,7 +69,21 @@ Para facilitar a conferência, é feito um agrupamento das notas do mesmo fornec
 ![image](https://user-images.githubusercontent.com/104908994/236008803-4c618027-0211-4080-8f47-a801a16ab510.png)
 
 ## (WMS) Geração de etiquetas (Carros aguardando desembarque)
-Ao termino do agrupamento de agendas, é feito o processo de geração das etiquetas para ser feita a conferência. Na tela "Carros aguardando desembarque" localiza a agenda "mãe", ao selecionar a opção etiqueta, é mostrado todos os produtos dela e a quantidade para cada palete. Checando na tela se todos itens possuem endereços apresentados, é confirmado a geração de etiquetas.
+Ao termino do agrupamento de agendas, é feito o processo de geração das etiquetas para ser feita a conferência. Na tela "Carros aguardando desembarque" localiza a agenda "mãe", ao selecionar a opção etiqueta, é mostrado todos os produtos dela e a quantidade para cada palett. Checando na tela se todos itens possuem endereços apresentados, é confirmado a geração de etiquetas.
 ![image](https://user-images.githubusercontent.com/104908994/236525678-17feb470-772e-458a-9148-8128a36d396f.png)
 ![image](https://user-images.githubusercontent.com/104908994/236525726-5aa7efd1-36bc-4ce8-a2d1-7e29c4dc94c6.png)
+
+Etiqueta gerada
+![image](https://user-images.githubusercontent.com/104908994/236527288-7c454412-6d80-4f07-9416-379d3adc14f2.png)
+
+**Nota:**Possível perceber que no canto inferior do exemplo de etiqueta é apresentado a informação "incompleto". Tal informação mostra que o pallet em questão não completa todo o endereço no porta pallet.
+
+## (WMS) Conferência pelo coletor
+Conferente valida se os produtos e as quantidades nas NFs batem com o recebimento físico. Para isso é utilizado do coletor, na área de "Recebimento" bipando a etiqueta gerada e as etiquetas coladas pelo fornecedor nos produtos/caixas. Quando a caixa possui mais de 1 unidade do produto, mas 1 etiqueta, bipa a mesma e informa na tela do coletor a quantidade. Ao bipar o último produto, ou informar a quantidade na tela do coletor e bipar, os dados são limpados para iniciar a próxima etiqueta gerada.
+
+![image](https://user-images.githubusercontent.com/104908994/236541795-85cb4380-1ed8-4ed0-9f3c-f0b7a589ea68.png)
+![image](https://user-images.githubusercontent.com/104908994/236541283-16f411c1-ee5c-47c4-be53-48b779dba757.png)
+![image](https://user-images.githubusercontent.com/104908994/236541593-8fab3e3c-8edd-4cd7-a447-71e70021391d.png)
+
+
 

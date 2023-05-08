@@ -18,6 +18,8 @@ As etapas são:
 6. (WMS) Integração com criação das agendas e agrupamento
 7. (WMS) Geração de etiquetas (Carros aguardando desembarque)
 8. (WMS) Conferência pelo coletor
+9. (WMS) CQ PENDENTE
+10. (GC) Input `INT_S_CAB_NOTA_FISCAL` e `INT_S_DET_NOTA_FISCAL`
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -88,4 +90,19 @@ Conferente valida se os produtos e as quantidades nas NFs batem com o recebiment
 **Nota:** é possível observar a tela "Consulta etiqueta recebida" para observar os as informações atreladas a etiqueta, como situação (ao término da conferência apresenta  "PALLET CONFERIDO", agenda, conferente, estoquista e etc.
 ![image](https://user-images.githubusercontent.com/104908994/236887785-532aae43-7cb2-4795-8b04-c4d123e6100b.png)
 
+## (WMS) CQ PENDENTE
+Ao realizar a impressão das etiquetas relacionadas a uma  agenda, na tela “Finalização CQ” ficará com status ‘150 - CQ PENDENTE’ até que seja finalizada.
+![image](https://user-images.githubusercontent.com/104908994/236888933-704aa663-cd4a-4dcc-9d59-77c6bbe73b8c.png)
 
+**Nota:** As abas detalhe controle qualidade, avaliação quesito e avaliação sub quesito só estarão populadas quando  quando o fornecedor passar pelo módulo da qualidade tradicional, ou parametrizado via sistema para tal.
+
+## (GC) Input `INT_S_CAB_NOTA_FISCAL` e `INT_S_DET_NOTA_FISCAL`
+Realizada a conferência no WMS, é feito o INSERT nas tabelas `INT_S_CAB_NOTA_FISCAL` e `INT_S_DET_NOTA_FISCAL` com as notas recebidas ou rejeitadas no WMS (por ex. cancelamento do desembarque). 
+![image](https://user-images.githubusercontent.com/104908994/236908450-203db699-2da8-46e8-97a1-c6bf1198a10c.png)
+![image](https://user-images.githubusercontent.com/104908994/236908501-962800dc-d5fe-43a7-a5ab-13a8cbe2ae9f.png)
+
+Com a confirmação de que todas as NFs foram inputadas nessas tabelas, é realizado o processamento e recebimento das NFs, com os passos:
+
+* Marcação do `NFT.DT_REC` com sysdate
+* Criação de `TCE` movimentando as peças do DA `ELP.IN_LOCAL_LES = ‘DA’` para RC `ELP.IN_LOCAL_LES = ‘RC’`
+* Criação de `TFE` movimentando as peças do local de RC `ELP.IN_LOCAL_LES = ‘RC’` para o `ELP/ELC.ID_LOCAL = 1`

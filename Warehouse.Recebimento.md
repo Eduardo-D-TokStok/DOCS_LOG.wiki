@@ -85,5 +85,7 @@ Conferente valida se os produtos e as quantidades nas NFs batem com o recebiment
 ![image](https://user-images.githubusercontent.com/104908994/236541283-16f411c1-ee5c-47c4-be53-48b779dba757.png)
 ![image](https://user-images.githubusercontent.com/104908994/236541593-8fab3e3c-8edd-4cd7-a447-71e70021391d.png)
 
+**Nota:** é possível observar a tela "Consulta etiqueta recebida" para observar os as informações atreladas a etiqueta, como situação (ao término da conferência apresenta  "PALLET CONFERIDO", agenda, conferente, estoquista e etc.
+![image](https://user-images.githubusercontent.com/104908994/236887785-532aae43-7cb2-4795-8b04-c4d123e6100b.png)
 
 

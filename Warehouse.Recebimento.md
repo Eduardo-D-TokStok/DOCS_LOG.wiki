@@ -104,5 +104,5 @@ Realizada a conferência no WMS, é feito o INSERT nas tabelas `INT_S_CAB_NOTA_F
 Com a confirmação de que todas as NFs foram inputadas nessas tabelas, é realizado o processamento e recebimento das NFs, com os passos:
 
 * Marcação do `NFT.DT_REC` com sysdate
-* Criação de `TCE` (tabela de registro de movimentações contábeis) movimentando as peças do DA `ELP.IN_LOCAL_LES = ‘DA’` para RC `ELP.IN_LOCAL_LES = ‘RC’`
-* Criação de `TFE` (tabela de registro de movimentações físicas) movimentando as peças do local de RC `ELP.IN_LOCAL_LES = ‘RC’` para o `ELP/ELC.ID_LOCAL = 1`
+* Criação de `TCE` (tabela de registro de movimentações contábeis) movimentando as peças do DA `ELP.IN_LOCAL_LES = ‘DA’` para RC `ELP.IN_LOCAL_LES = ‘RC’` 
+* Criação de `TFE` (tabela de registro de movimentações físicas) movimentando as peças do local de RC `ELP.IN_LOCAL_LES = ‘RC’` para o `ELP/ELC.ID_LOCAL = 1` (RC de recebimento, área temporária para recebimento dos produtos que após alocados são transferidos para '1', marcação no GC para estoque "bom").

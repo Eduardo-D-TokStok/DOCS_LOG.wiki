@@ -20,6 +20,7 @@ As etapas são:
 8. (WMS) Conferência pelo coletor
 9. (WMS) CQ PENDENTE
 10. (GC) Input `INT_S_CAB_NOTA_FISCAL` e `INT_S_DET_NOTA_FISCAL`
+11. (WMS) Armazenagem 
 
 
 ## (GCAN) Com a chegada do caminhão contendo os produtos do fornecedor 
@@ -106,3 +107,12 @@ Com a confirmação de que todas as NFs foram inputadas nessas tabelas, é reali
 * Marcação do `NFT.DT_REC` com sysdate
 * Criação de `TCE` (tabela de registro de movimentações contábeis) movimentando as peças do DA `ELP.IN_LOCAL_LES = ‘DA’` para RC `ELP.IN_LOCAL_LES = ‘RC’` 
 * Criação de `TFE` (tabela de registro de movimentações físicas) movimentando as peças do local de RC `ELP.IN_LOCAL_LES = ‘RC’` para o `ELP/ELC.ID_LOCAL = 1` (RC de recebimento, área temporária para recebimento dos produtos que após alocados são transferidos para '1', marcação no GC para estoque "bom").
+
+## (WMS) Armazenagem 
+Formado o pallet, é bipado a etiqueta de recebimento que indica o endereço de alocação e gerado uma tarefa para alocação dos produtos.
+Para utilizar o coletor nessa fase, é feito pelas telas movimento, armazenagem e bipa/inputa o número da etiqueta.
+
+![image](https://github.com/Eduardo-D-TokStok/DOCS_LOG/assets/104908994/0f3d160b-8058-4c76-bc15-f010f4487841)
+![image](https://github.com/Eduardo-D-TokStok/DOCS_LOG/assets/104908994/43690332-ff9f-424b-b8dc-4bd4b375ab23)
+
+![image](https://github.com/Eduardo-D-TokStok/DOCS_LOG/assets/104908994/f167f84c-3bfe-4f4c-b8d5-c56152b7a2b4)

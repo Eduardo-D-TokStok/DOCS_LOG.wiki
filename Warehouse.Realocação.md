@@ -1,0 +1,1 @@
+Material acerca de realocação e suas interações sistêmicas

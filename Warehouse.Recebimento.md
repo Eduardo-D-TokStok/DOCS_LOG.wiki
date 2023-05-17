@@ -116,3 +116,5 @@ Para utilizar o coletor nessa fase, é feito pelas telas movimento, armazenagem 
 ![image](https://github.com/Eduardo-D-TokStok/DOCS_LOG/assets/104908994/43690332-ff9f-424b-b8dc-4bd4b375ab23)
 
 ![image](https://github.com/Eduardo-D-TokStok/DOCS_LOG/assets/104908994/f167f84c-3bfe-4f4c-b8d5-c56152b7a2b4)
+
+**Obs:** Sistema está parametrizado para armazenagem em endereços que podem ser completados.

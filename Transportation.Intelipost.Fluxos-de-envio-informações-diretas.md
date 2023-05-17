@@ -15,3 +15,13 @@ Tais ações utilizam-se da estratégia de que as transportadoras possuem APIs d
 * Já descrito as alterações na Package `PCK_INTELIPOST` (criação e seleção das informações do JSON) e validação da troca de situações
 
 https://drive.google.com/drive/folders/1VBF9gScjBMn2neJtVzkGwoRKbkufhhjg
+
+## GC
+
+Tabelas utilizadas para saber quais transportadoras serão passadas as informações diretamente, assim como os parâmetros para utilização das APIs:
+
+* `GC.T_TRANSP_ENVIO_DIRETO`  - Cadastro de transportadoras que recebem dados de coleta sem intermedio da intelipost
+* `T_CONFIG_ACCESS_API` - Configuração de acesso das APIs
+* `WS_INTELIPOST_ORDER` - Dados capturados do pedido de envio INTELIPOST **
+
+** nós vamos continuar utilizando a estrutura como centralizadora dos pedidos envolvidos no fluxo de Entrega Terceirizada
